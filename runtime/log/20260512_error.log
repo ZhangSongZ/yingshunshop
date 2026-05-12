@@ -1,0 +1,22 @@
+2026-05-12 16:33:17|error|发送短信失败,失败原因:获取token失败:缺少参数
+2026-05-12 16:47:44|error|发送短信失败,失败原因:获取token失败:缺少参数
+2026-05-12 16:47:44|error|发送短信失败,失败原因:获取token失败:缺少参数
+2026-05-12 16:48:18|error|发送短信失败,失败原因:获取token失败:缺少参数
+2026-05-12 16:48:18|error|发送短信失败,失败原因:获取token失败:缺少参数
+2026-05-12 16:48:40|error|发送短信失败,失败原因:获取token失败:缺少参数
+2026-05-12 16:48:40|error|发送短信失败,失败原因:获取token失败:缺少参数
+2026-05-12 16:50:40|error|发送短信失败,失败原因:获取token失败:缺少参数
+2026-05-12 16:50:40|error|发送短信失败,失败原因:获取token失败:缺少参数
+2026-05-12 16:55:16|error|发送短信失败,失败原因:获取token失败:缺少参数
+2026-05-12 16:55:16|error|1|60.16.243.145|380|put|adminapi|/adminapi/order/refund/49|{"refund_price":1680,"cart_ids":[],"id":"49"}|{"file":"/www/wwwroot/ysi.gracesy.com/crmeb/vendor/guzzlehttp/guzzle/src/Handler/CurlFactory.php","line":449,"message":"SSL certificate not found: /www/wwwroot/ysi.gracesy.com/crmeb/public/uploads/www/wwwroot/ysi.gracesy.com/crmeb/runtime/pem/9afb7492737d5be7d37f71b4d62ee131.pem","code":0}
+2026-05-12 16:56:45|error|发送短信失败,失败原因:获取token失败:缺少参数
+2026-05-12 16:56:45|error|1|60.16.243.145|412|put|adminapi|/adminapi/order/refund/52|{"refund_price":0.01,"cart_ids":[],"id":"52"}|{"file":"/www/wwwroot/ysi.gracesy.com/crmeb/vendor/guzzlehttp/guzzle/src/Handler/CurlFactory.php","line":449,"message":"SSL certificate not found: /www/wwwroot/ysi.gracesy.com/crmeb/public/uploads/www/wwwroot/ysi.gracesy.com/crmeb/runtime/pem/9afb7492737d5be7d37f71b4d62ee131.pem","code":0}
+2026-05-12 16:58:50|error|发送短信失败,失败原因:获取token失败:缺少参数
+2026-05-12 16:58:50|error|1|60.16.243.145|400|put|adminapi|/adminapi/order/refund/51|{"refund_price":0.01,"cart_ids":[],"id":"51"}|{"file":"/www/wwwroot/ysi.gracesy.com/crmeb/vendor/guzzlehttp/guzzle/src/Handler/CurlFactory.php","line":449,"message":"SSL certificate not found: /www/wwwroot/ysi.gracesy.com/crmeb/public/uploads/www/wwwroot/ysi.gracesy.com/crmeb/runtime/pem/9afb7492737d5be7d37f71b4d62ee131.pem","code":0}
+2026-05-12 17:06:23|error|发送短信失败,失败原因:获取token失败:缺少参数
+2026-05-12 17:06:23|error|发送短信失败,失败原因:获取token失败:缺少参数
+2026-05-12 17:06:37|error|发送短信失败,失败原因:获取token失败:缺少参数
+2026-05-12 17:06:45|error|发送短信失败,失败原因:获取token失败:缺少参数
+2026-05-12 17:06:52|error|发送短信失败,失败原因:获取token失败:缺少参数
+2026-05-12 17:08:18|error|发送短信失败,失败原因:获取token失败:缺少参数
+2026-05-12 17:08:18|error|发送短信失败,失败原因:获取token失败:缺少参数

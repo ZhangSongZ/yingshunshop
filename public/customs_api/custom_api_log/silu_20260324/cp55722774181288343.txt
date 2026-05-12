@@ -1,0 +1,1 @@
+---{"code":"20000","message":"payExchangeInfoHead.totalAmount : totalAmount不能低于0.00001;  payExchangeInfoHead.tradingTime : tradingTime不为空;  payExchangeInfoLists[0].goodsInfo : goodsInfo商品信息不为空;  ","total":0,"serviceTime":1774338697628}---
